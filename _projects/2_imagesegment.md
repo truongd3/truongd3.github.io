@@ -1,10 +1,11 @@
 ---
 layout: page
-title: project 5
-description: a project with a background image
-img: assets/img/1.jpg
-importance: 3
-category: fun
+title: Image Segmentation with Parallel K-Means Clustering
+description: Speedup Image Segmentation with Parallel K-Means Clustering using MPI, CUDA
+img: assets/img/projects/imageSegmentation.png
+redirect: https://github.com/truongd3/Image-Segmentation-Parallel-KMeans-Clustering
+importance: 1
+category: work
 ---
 
 Every project has a beautiful feature showcase page.
@@ -36,7 +37,7 @@ To give your project a background in the portfolio page, just add the img tag to
 </div>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/projects/imageSegmentation.png" title="example image" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">

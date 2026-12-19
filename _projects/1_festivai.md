@@ -1,10 +1,11 @@
 ---
 layout: page
-title: project 4
-description: another without an image
-img:
-importance: 3
-category: fun
+title: Festival Itinerary AI Multi-Agent
+description: A multi-agent AI appl that generates itineraries to global festivals and countries from users' abstract and concrete prompts
+img: assets/img/projects/festivai.png
+redirect: https://www.youtube.com/watch?v=XkL_dui6n04
+importance: 1
+category: work
 ---
 
 Every project has a beautiful feature showcase page.
@@ -36,7 +37,7 @@ To give your project a background in the portfolio page, just add the img tag to
 </div>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/projects/imageSegmentation.png" title="example image" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
