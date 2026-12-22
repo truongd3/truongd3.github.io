@@ -34,6 +34,9 @@
 }
 
 .post-title {
+  color: var(--global-theme-color);
+  font-weight: 700;
+
   mjx-container[jax="CHTML"][display="true"] {
     display: unset;
   }
@@ -101,6 +104,10 @@
 }
 
 .post {
+  article h2 {
+    color: var(--global-theme-color);
+  }
+
   .post-meta {
     color: var(--global-text-color-light);
     font-size: 0.875rem;
@@ -122,6 +129,27 @@
       }
     }
   }
+
+  details {
+    color: var(--global-text-color);
+    background-color: var(--global-code-bg-color);
+    margin-top: 0;
+    padding: 8px 12px;
+    position: relative;
+    border-radius: 6px;
+    display: block;
+    margin-bottom: 20px;
+    grid-column: text;
+    overflow: auto;
+    max-width: 100%;
+    summary {
+      color: var(--global-theme-color);
+    }
+    p {
+      margin-top: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
+  }
 }
 
 .featured-posts {
@@ -139,7 +167,7 @@
       color: var(--global-theme-color);
 
       .card-title {
-        color: var(--global-theme-color);
+        color: #b509ac;
       }
     }
   }
