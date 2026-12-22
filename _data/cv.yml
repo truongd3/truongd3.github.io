@@ -13,10 +13,9 @@ cv:
       username: 2dt
 
   address:
-  #   street: 2712 Broadway St
     city: Corvallis
     region: Oregon
-  #   postalCode: CA 94115
+    postalCode: OR 97333
     countryCode: US
 
   sections:
@@ -46,9 +45,6 @@ cv:
         start_date: 2026
         end_date: 2026
         summary: API Hub.
-        # highlights:
-        #   - Relativity
-        #   - Description 2.
 
       - company: Crane Co.
         position: Software Engineer Intern
