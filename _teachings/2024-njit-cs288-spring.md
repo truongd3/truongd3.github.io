@@ -45,7 +45,7 @@ schedule:
       * A* Search and State Space Search
 
   - week: 11
-    topic: Programs with multiple threads 
+    topic: Programs with multiple threads
 
   - week: 12
     topic: Parallel computing with MPI
