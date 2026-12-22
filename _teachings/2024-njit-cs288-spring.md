@@ -2,7 +2,7 @@
 layout: course
 title: Intensive Programming in Linux
 description: This program is designed to provide students with a strong foundation in programming concepts and practical skills within the Linux environment.
-instructor: Prof. Mohit Dale 
+instructor: Prof. Mohit Dale
 year: 2024
 term: Spring
 course_id: njit-cs288
