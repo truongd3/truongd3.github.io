@@ -1,15 +1,9 @@
-"adams":
-  - firstname: ["Edwin", "E.", "E. P.", "Edwin Plimpton"]
-    url: https://en.wikipedia.org/wiki/Edwin_Plimpton_Adams
-
 "marvin":
   - firstname: ["Marvin", "M.", "M. K.", "Marvin K."]
     url: https://web.njit.edu/~marvin/
-
 "shacao":
   - firstname: ["Holly", "Sha", "Holly (Sha)", "Holly Cao"]
     url: https://hollycaosha.com/
-
-"przibram":
-  - firstname: ["Karl"]
-    url: https://link.springer.com/article/10.1007/s00016-019-00242-z
+"truong":
+  - firstname: ["Truong", "Richard"]
+    url: https://www.linkedin.com/in/2dt/
