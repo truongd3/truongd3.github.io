@@ -52,7 +52,6 @@ schedule:
 
   - week: 13
     topic: Web Scraping
-
 ---
 
 ## Course Overview
