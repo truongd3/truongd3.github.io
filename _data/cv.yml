@@ -93,13 +93,13 @@ cv:
         awarder: IYMC
         url: https://drive.google.com/file/d/1zw8ITUdNdwX2CpRcSGThn7nqbl2xFBlw/view
         summary: IYMC is a global online mathematics competition for high school and university students.
-      
+
       - title: Academic Scholar Award
         authors:
           - "Truong Dang"
         date: 2021
         awarder: NJIT
-      
+
       - title: Freshman Award
         authors:
           - "Truong Dang"
@@ -108,7 +108,7 @@ cv:
 
     Publications:
       - title: Computing Estimators of a Quantile and Conditional Value-at-Risk
-        authors: 
+        authors:
           - Sha Cao
           - Truong Dang
           - James M. Calvin

@@ -50,7 +50,6 @@ For students at a 67 level or above, understanding the problem descriptions and 
 
 ### General:
 
-
 ## Pattern 6: Monotonic Stack
 
 ### Why Important:
@@ -66,7 +65,6 @@ A **stack** is a linear data structure that follows the **LIFO (Last In, First O
 | Push | Add an item to the top | $O(1)$ |
 | Pop | Remove the top item | $O(1)$ |
 | Peek/Top | View the top item | $O(1)$ |
-
 
 A **monotonic stack** is a stack whose elements stay in either increasing or decreasing order from bottom to top.
 
@@ -111,6 +109,9 @@ A **monotonic stack** is a stack whose elements stay in either increasing or dec
 
 ## Pattern 9: Binary Search
 
+### Why Important:
+
+### General:
 
 ## Pattern 10: Binary Tree Traversal
 
@@ -127,11 +128,9 @@ A **monotonic stack** is a stack whose elements stay in either increasing or dec
 - Topological sort
 - Graph coloring
 
-
 ## Pattern 12: Breadth-First Search (BFS)
 
 ### Why Important:
-
 
 ## Pattern 13: Matrix Traversal
 
