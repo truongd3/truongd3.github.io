@@ -1,9 +1,9 @@
 ---
 layout: post
 title: 15 Common DSA Patterns for Tech Interviews
-date: 2026-12-21 15:09:00
+date: 2026-12-21
 description: an example of a blog post with table of contents on a sidebar
-tags: cs swe interview dsa coding
+tags: cs swe interview dsa coding leetcode
 categories: Computer-Science
 giscus_comments: false
 related_posts: false
@@ -11,31 +11,47 @@ toc:
   sidebar: left
 featured: true
 pretty_table: true
+authors:
+  - name: Truong Dang
+    url: "https://www.linkedin.com/in/2dt"
+    affiliations:
+      name: OSU, NJIT
 ---
 
 For students at a 67 level or above, understanding the problem descriptions and solving the problems on LeetCode is generally easy. I either didn't find it difficult brainstorming the approach, data structures, or algorithms because I know exactly the topics of the question I'm working on. But I used struggle during interviews. This is because I tried to solve every problem differently instead of recognizing patterns. So, I decided to break down DSA into clear patterns and master each one, interviews become much more manageable. Therefore, I've compiled the complete list of patterns students absolutely need to know!
 
-## Pattern 01: Sliding Window
+## Pattern 1: Sliding Window
 
-To add a table of contents to a post as a sidebar, simply add
+### Why Important:
 
-## Pattern 02: Prefix Sum
+### General:
 
+## Pattern 2: Prefix Sum
 
-## Pattern 03: Two Pointers
+### Why Important:
 
+### General:
 
-## Pattern 04: Fast & Slow Pointers
+## Pattern 3: Two Pointers
 
+### Why Important:
 
-## Pattern 05: LinkedList In-place Reversal
+### General:
+
+## Pattern 4: Fast & Slow Pointers
+
+### Why Important:
+
+### General:
+
+## Pattern 5: LinkedList In-place Reversal
 
 ### Why Important:
 
 ### General:
 
 
-## Pattern 06: Monotonic Stack
+## Pattern 6: Monotonic Stack
 
 ### Why Important:
 
@@ -81,29 +97,56 @@ A **monotonic stack** is a stack whose elements stay in either increasing or dec
 - [42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water)
 {% enddetails %}
 
-## Pattern 07: 
+## Pattern 7: Top K Elements
+
+### Why Important:
+
+### General:
+
+## Pattern 8: Overlapping Intervals
+
+### Why Important:
+
+### General:
+
+## Pattern 9: Binary Search
 
 
-## Pattern 08:
+## Pattern 10: Binary Tree Traversal
 
 
-## Pattern 09:
+## Pattern 11: Depth-First Search (DFS)
+
+### Why Important:
+
+### When to Use:
+
+- Tree depth/height, path sum problems
+- Cycle detection
+- Connected components
+- Topological sort
+- Graph coloring
 
 
-## Pattern 10:
+## Pattern 12: Breadth-First Search (BFS)
+
+### Why Important:
 
 
-## Pattern 11: 
+## Pattern 13: Matrix Traversal
 
+### Why Important:
 
-## Pattern 12: 
+### General:
 
+## Pattern 14: Backtracking
 
-## Pattern 13: 
+### Why Important:
 
+### General:
 
-## Pattern 14:
+## Pattern 15: Dynamic Programming
 
+### Why Important:
 
-## Pattern 15: 
-
+### General:
