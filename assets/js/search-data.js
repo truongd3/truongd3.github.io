@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "projects",
-          description: "A growing collection of your cool projects.",
+          description: "A growing collection of my cool projects.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "post-a-post-with-plotly-js",
+        },{id: "post-15-common-dsa-patterns-for-tech-interviews",
+        
+          title: "15 Common DSA Patterns for Tech Interviews",
+        
+        description: "an example of a blog post with table of contents on a sidebar",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/DSApatterns/";
+          
+        },
+      },{id: "post-a-post-with-plotly-js",
         
           title: "a post with plotly.js",
         
@@ -114,17 +125,6 @@ ninja.data = [{
             window.location.href = "/blog/2024/pseudocode/";
           
         },
-      },{id: "post-a-post-with-code-diff",
-        
-          title: "a post with code diff",
-        
-        description: "this is how you can display code diffs",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/code-diff/";
-          
-        },
       },{id: "post-a-post-with-advanced-image-components",
         
           title: "a post with advanced image components",
@@ -147,17 +147,6 @@ ninja.data = [{
             window.location.href = "/blog/2024/vega-lite/";
           
         },
-      },{id: "post-a-post-with-geojson",
-        
-          title: "a post with geojson",
-        
-        description: "this is what included geojson code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2024/geojson-map/";
-          
-        },
       },{id: "post-a-post-with-echarts",
         
           title: "a post with echarts",
@@ -178,39 +167,6 @@ ninja.data = [{
         handler: () => {
           
             window.location.href = "/blog/2024/chartjs/";
-          
-        },
-      },{id: "post-a-post-with-tikzjax",
-        
-          title: "a post with TikZJax",
-        
-        description: "this is what included TikZ code could look like",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/tikzjax/";
-          
-        },
-      },{id: "post-a-post-with-bibliography",
-        
-          title: "a post with bibliography",
-        
-        description: "an example of a blog post with bibliography",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/post-bibliography/";
-          
-        },
-      },{id: "post-a-post-with-jupyter-notebook",
-        
-          title: "a post with jupyter notebook",
-        
-        description: "an example of a blog post with jupyter notebook",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2023/jupyter-notebook/";
           
         },
       },{id: "post-a-post-with-custom-blockquotes",
@@ -279,17 +235,6 @@ ninja.data = [{
             window.location.href = "/blog/2023/table-of-contents/";
           
         },
-      },{id: "post-a-post-with-giscus-comments",
-        
-          title: "a post with giscus comments",
-        
-        description: "an example of a blog post with giscus comments",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2022/giscus-comments/";
-          
-        },
       },{id: "post-displaying-external-posts-on-your-al-folio-blog",
         
           title: 'Displaying External Posts on Your al-folio Blog <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
@@ -299,17 +244,6 @@ ninja.data = [{
         handler: () => {
           
             window.open("https://medium.com/@al-folio/displaying-external-posts-on-your-al-folio-blog-b60a1d241a0a?source=rss-17feae71c3c4------2", "_blank");
-          
-        },
-      },{id: "post-a-post-with-redirect",
-        
-          title: "a post with redirect",
-        
-        description: "you can also redirect to assets like pdf",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/assets/pdf/example_pdf.pdf";
           
         },
       },{id: "post-a-post-with-diagrams",
@@ -332,39 +266,6 @@ ninja.data = [{
         handler: () => {
           
             window.location.href = "/blog/2021/distill/";
-          
-        },
-      },{id: "post-a-post-with-twitter",
-        
-          title: "a post with twitter",
-        
-        description: "an example of a blog post with twitter",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2020/twitter/";
-          
-        },
-      },{id: "post-a-post-with-disqus-comments",
-        
-          title: "a post with disqus comments",
-        
-        description: "an example of a blog post with disqus comments",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2015/disqus-comments/";
-          
-        },
-      },{id: "post-a-post-with-math",
-        
-          title: "a post with math",
-        
-        description: "an example of a blog post with some math",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2015/math/";
           
         },
       },{id: "post-a-post-with-code",
@@ -405,47 +306,52 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
+            },},{id: "news-i-join-venera-ai-as-a-software-engineer",
+          title: 'I join Venera AI as a Software Engineer! 👨‍💻',
           description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
+          section: "News",},{id: "news-i-moved-to-corvallis-oregon-to-start-my-master-in-computer-science-study-at-oregon-state-university",
+          title: 'I moved to Corvallis, Oregon to start my Master in Computer Science study...',
           description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
-          description: "",
-          section: "News",},{id: "projects-project-1",
-          title: 'project 1',
-          description: "with background image",
+          section: "News",},{id: "projects-festival-itinerary-ai-multi-agent",
+          title: 'Festival Itinerary AI Multi-Agent',
+          description: "A multi-agent AI appl that generates itineraries to global festivals and countries from users&#39; abstract and concrete prompts",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project/";
-            },},{id: "projects-project-2",
-          title: 'project 2',
-          description: "a project with a background image and giscus comments",
+              window.location.href = "/projects/1_festivai/";
+            },},{id: "projects-image-segmentation-with-parallel-k-means-clustering",
+          title: 'Image Segmentation with Parallel K-Means Clustering',
+          description: "Speedup Image Segmentation with Parallel K-Means Clustering using MPI, CUDA",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2_project/";
-            },},{id: "projects-project-3-with-very-long-name",
-          title: 'project 3 with very long name',
-          description: "a project that redirects to another website",
+              window.location.href = "/projects/2_imagesegment/";
+            },},{id: "projects-leetcode-note-taker-chrome-extension",
+          title: 'LeetCode Note Taker Chrome Extension',
+          description: "A Chrome Extension to take note from GitHub lessons using Gemini Nano APIs",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/3_project/";
-            },},{id: "projects-project-4",
-          title: 'project 4',
-          description: "another without an image",
+              window.location.href = "/projects/3_chromeextension/";
+            },},{id: "projects-parallel-code-scanner",
+          title: 'Parallel Code Scanner',
+          description: "Analyze libraries used in Python code using Golang and GPT, Gemini API",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/4_project/";
-            },},{id: "projects-project-5",
-          title: 'project 5',
-          description: "a project with a background image",
+              window.location.href = "/projects/4_golanganalyzer/";
+            },},{id: "projects-vaccine-fairness-amp-equity",
+          title: 'Vaccine Fairness &amp;amp; Equity',
+          description: "A Flask app deployed by Docker on IBM Cloud supports vaccine allocation analysis for 127 health services across New Jersey",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/5_project/";
-            },},{id: "projects-project-8",
-          title: 'project 8',
-          description: "an other project with a background image and giscus comments",
+              window.location.href = "/projects/5_vaccine/";
+            },},{id: "projects-digital-analog-clock",
+          title: 'Digital Analog Clock',
+          description: "Digital and Analog clock display using basic HTML/CSS and JavaScript",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/8_project/";
+              window.location.href = "/projects/6_clock/";
+            },},{id: "projects-n-puzzle-game",
+          title: 'N-Puzzle Game',
+          description: "Sliding Puzzle Game using A* Search Algorithm and C Programming",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/7_npuzzle/";
+            },},{id: "projects-house-price-prediction",
+          title: 'House Price Prediction',
+          description: "Interpretable Gradient Boosting - Real Estate House Price Prediction",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/8_houseprice/";
             },},{id: "teachings-introduction-to-computer-science-ii",
           title: 'Introduction to Computer Science II',
           description: "This course covers Data Structures and Algorithms, emphasizing implementations in the Java programming language.",
@@ -453,9 +359,19 @@ ninja.data = [{
               window.location.href = "/teachings/2023-njit-cs114/";
             },},{id: "teachings-intensive-programming-in-linux",
           title: 'Intensive Programming in Linux',
-          description: "This comprehensive program is designed to provide students with a strong foundation in programming concepts and practical skills within the Linux environment.",
+          description: "This program is designed to provide students with a strong foundation in programming concepts and practical skills within the Linux environment.",
           section: "Teachings",handler: () => {
-              window.location.href = "/teachings/2024-njit-cs288/";
+              window.location.href = "/teachings/2024-njit-cs288-fall/";
+            },},{id: "teachings-intensive-programming-in-linux",
+          title: 'Intensive Programming in Linux',
+          description: "This program is designed to provide students with a strong foundation in programming concepts and practical skills within the Linux environment.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teachings/2024-njit-cs288-spring/";
+            },},{id: "teachings-intensive-programming-in-linux",
+          title: 'Intensive Programming in Linux',
+          description: "This program is designed to provide students with a strong foundation in programming concepts and practical skills within the Linux environment.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/teachings/2025-njit-cs288-spring/";
             },},{id: "teachings-introduction-to-machine-learning",
           title: 'Introduction to Machine Learning',
           description: "This course provides an introduction to machine learning concepts, algorithms, and applications. Students will learn about supervised and unsupervised learning, model evaluation, and practical implementations.",
