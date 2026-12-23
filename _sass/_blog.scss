@@ -1,6 +1,7 @@
 /*******************************************************************************
  * Blog post and listing styles
  ******************************************************************************/
+@use "variables" as v;
 
 .header-bar {
   border-bottom: 1px solid var(--global-divider-color);
@@ -106,6 +107,10 @@
 .post {
   article h2 {
     color: var(--global-theme-color);
+  }
+
+  article h3 {
+    color: #{v.$light-purple-color};
   }
 
   .post-meta {

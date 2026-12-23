@@ -26,11 +26,23 @@ For students at a 67 level or above, understanding the problem descriptions and 
 
 ### General:
 
+### When to Use:
+
+### Key Technique:
+
+### Practice Problems:
+
 ## Pattern 2: Prefix Sum
 
 ### Why Important:
 
 ### General:
+
+### When to Use:
+
+### Key Technique:
+
+### Practice Problems:
 
 ## Pattern 3: Two Pointers
 
@@ -38,17 +50,35 @@ For students at a 67 level or above, understanding the problem descriptions and 
 
 ### General:
 
+### When to Use:
+
+### Key Technique:
+
+### Practice Problems:
+
 ## Pattern 4: Fast & Slow Pointers
 
 ### Why Important:
 
 ### General:
 
+### When to Use:
+
+### Key Technique:
+
+### Practice Problems:
+
 ## Pattern 5: LinkedList In-place Reversal
 
 ### Why Important:
 
 ### General:
+
+### When to Use:
+
+### Key Technique:
+
+### Practice Problems:
 
 ## Pattern 6: Monotonic Stack
 
@@ -101,11 +131,23 @@ A **monotonic stack** is a stack whose elements stay in either increasing or dec
 
 ### General:
 
+### When to Use:
+
+### Key Technique:
+
+### Practice Problems:
+
 ## Pattern 8: Overlapping Intervals
 
 ### Why Important:
 
 ### General:
+
+### When to Use:
+
+### Key Technique:
+
+### Practice Problems:
 
 ## Pattern 9: Binary Search
 
@@ -120,6 +162,19 @@ A **monotonic stack** is a stack whose elements stay in either increasing or dec
 
 ### Why Important:
 
+DFS is your go-to for tree problems, graph cycle detection, path finding, and exploring all possibilities. DFS is particularly elegant with recursion and forms the basis for backtracking problems.
+
+### General:
+
+DFS is a graph/tree traversal algorithm that explores as far as possible. We start at a node and move to one of its unvisited neighbors. From there, we move to another unvisited neighbor, and keep going as deep as we can.
+
+#### Core Mechanics:
+
+- Data structure: **stack** (can implement recursion or iterative)
+- Visited tracking
+- Time complexity: $O(V + E)$ for _adjacency lists_. $O(V^2)$ for _adjacency matrices_.
+- Space complexity: $O(V)$
+
 ### When to Use:
 
 - Tree depth/height, path sum problems
@@ -128,15 +183,87 @@ A **monotonic stack** is a stack whose elements stay in either increasing or dec
 - Topological sort
 - Graph coloring
 
+### Key Technique:
+
+- Decide when to add node to stack
+- Mark visited
+- Process current node. This can be anything, depend on the problem requirement
+- Visit next neighbors
+- (Unmark visited if backtracking needed)
+
+#### Recursion Implementation:
+
+```python
+def dfs(graph, node, visited):
+  visited[node] = True # mark visited
+  print(node, end=" ") # process current node
+
+  for neighbor in graph[node]:
+    if not visited[neighbor]:
+      dfs(graph, neighbor, visited)
+```
+
+#### Iterative Implementation:
+
+If you are beginner, stick to this method. I personally prefer iterative implementation.
+
+```python
+def dfs(graph, start):
+  visited = [False] * len(graph)
+  stack = [start]
+
+  while stack:
+    node = stack.pop()
+    if visited[node]:
+        continue
+
+    visited[node] = True # mark visited
+    print(node, end=" ") # process current node
+
+    for neighbor in graph[node]:
+        if not visited[neighbor]:
+            stack.append(neighbor)
+```
+
+### Practice Problems:
+
+{% details Practice problems %}
+- [200. Number of Islands](https://leetcode.com/problems/number-of-islands)
+- [417. Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow)
+- [207. Course Schedule](https://leetcode.com/problems/course-schedule)
+- [210. Course Schedule II](https://leetcode.com/problems/course-schedule-ii)
+- [329. Longest Increasing Path in a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix)
+- [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree)
+- [112. Path Sum](https://leetcode.com/problems/path-sum)
+- [133. Clone Graph](https://leetcode.com/problems/clone-graph)
+- [690. Employee Importance](https://leetcode.com/problems/employee-importance)
+{% enddetails %}
+
 ## Pattern 12: Breadth-First Search (BFS)
 
 ### Why Important:
+
+...
+
+### General:
+
+### When to Use:
+
+### Key Technique:
+
+### Practice Problems:
 
 ## Pattern 13: Matrix Traversal
 
 ### Why Important:
 
 ### General:
+
+### When to Use:
+
+### Key Technique:
+
+### Practice Problems:
 
 ## Pattern 14: Backtracking
 
@@ -149,3 +276,9 @@ A **monotonic stack** is a stack whose elements stay in either increasing or dec
 ### Why Important:
 
 ### General:
+
+### When to Use:
+
+### Key Technique:
+
+### Practice Problems:
