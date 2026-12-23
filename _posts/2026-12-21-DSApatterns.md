@@ -170,7 +170,7 @@ DFS is a graph/tree traversal algorithm that explores as far as possible. We sta
 
 #### Core Mechanics:
 
-- Data structure: **stack** (can implement recursion or iterative)
+- Data structure: **stack** (LIFO, typically regular `[]` in Python). Can implement recursion or iterative.
 - Visited tracking
 - Time complexity: $O(V + E)$ for _adjacency lists_. $O(V^2)$ for _adjacency matrices_.
 - Space complexity: $O(V)$
@@ -243,15 +243,63 @@ def dfs(graph, start):
 
 ### Why Important:
 
-...
+BFS is your go-to for shortest paths in unweighted graphs, level-order tree traversals, and nearest-neighbor exploration. Because it expands layer by layer, the first time you reach a target node is guaranteed to use the fewest edges.
 
 ### General:
 
+BFS is a graph/tree traversal algorithm that explores as broadly as possible before going deeper. We start at a node, visit all of its immediate unvisited neighbors, then move to their unvisited neighbors, expanding outward like ripples in a pond.
+
+#### Core Mechanics:
+
+- Data structure: **queue** (FIFO, typically `collections.deque` in Python)
+- Visited tracking
+- Time complexity: $O(V + E)$ for adjacency lists. $O(V^2)$ for adjacency matrices.
+- Space complexity: $O(V)$
+
 ### When to Use:
+
+- Shortest path in unweighted graph
+- Level-order traversal
+- Minimum steps/moves problems
+- Connected components
+- "Nearest" problems
 
 ### Key Technique:
 
+- Decide when to add node to queue
+- Mark visited
+- Pop from the front of the queue
+- Process current node. This can be anything, depend on the problem requirement
+- Enqueue unvisited neighbors and mark them visited right away (optionally track `level` or `parent` for shortest-path reconstruction)
+
+```python
+def bfs(graph, start):
+  visited = [False] * len(graph)
+  queue = deque([start])
+  visited[start] = True # mark visited
+
+  while queue:
+    node = queue.popleft()
+    print(node, end=" ") # process current node
+
+    for neighbor in graph[node]:
+      if not visited[neighbor]:
+        visited[neighbor] = True # mark visited before pushing
+        queue.append(neighbor)
+```
+
 ### Practice Problems:
+
+{% details Practice problems %}
+- [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal)
+- [112. Path Sum](https://leetcode.com/problems/path-sum)
+- [994. Rotting Oranges](https://leetcode.com/problems/rotting-oranges)
+- [542. 01 Matrix](https://leetcode.com/problems/01-matrix)
+- [1091. Shortest Path in Binary Matrix](https://leetcode.com/problems/shortest-path-in-binary-matrix)
+- [286. Walls and Gates](https://leetcode.com/problems/walls-and-gates)
+- [127. Word Ladder](https://leetcode.com/problems/word-ladder)
+- [2812. Find the Safest Path in a Grid](https://leetcode.com/problems/find-the-safest-path-in-a-grid)
+{% enddetails %}
 
 ## Pattern 13: Matrix Traversal
 
