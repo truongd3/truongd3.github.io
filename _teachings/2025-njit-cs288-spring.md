@@ -2,7 +2,7 @@
 layout: course
 title: Intensive Programming in Linux
 description: This program is designed to provide students with a strong foundation in programming concepts and practical skills within the Linux environment.
-instructor: Prof. Mohit Dale 
+instructor: Prof. Mohit Dale
 year: 2025
 term: Spring
 course_id: njit-cs288
@@ -45,14 +45,13 @@ schedule:
       * A* Search and State Space Search
 
   - week: 11
-    topic: Programs with multiple threads 
+    topic: Programs with multiple threads
 
   - week: 12
     topic: Parallel computing with MPI
 
   - week: 13
     topic: Web Scraping
-
 ---
 
 ## Course Overview
